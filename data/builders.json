@@ -7,7 +7,7 @@
   "by_city": {
    "Seattle": {
     "total": 12312,
-    "completed": 7063,
+    "completed": 7070,
     "permits_by_year": {
      "2010": 157,
      "2011": 117,
@@ -42,7 +42,7 @@
    }
   },
   "total_permits": 12532,
-  "completed_permits": 7111,
+  "completed_permits": 7118,
   "attributed_permits": 822,
   "builders_listed": 589,
   "permits_by_year": {
@@ -64,7 +64,7 @@
    "2025": 1070,
    "2026": 449
   },
-  "generated": "2026-11-23"
+  "generated": "2026-11-30"
  },
  "builders": [
   {
@@ -17270,6 +17270,38 @@
    ]
   },
   {
+   "slug": "davis-built-homes",
+   "name": "Davis Built Homes",
+   "permits_total": 1,
+   "permits_completed": 1,
+   "cities": {
+    "Seattle": {
+     "total": 1,
+     "completed": 1
+    }
+   },
+   "first_year": "2025",
+   "last_year": "2025",
+   "median_cost": 927330.0,
+   "license": null,
+   "permits": [
+    {
+     "permitnum": "6966625-CN",
+     "city": "Seattle",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Establish use as single family residence with attached accessory dwelling unit  per land use code. Construct new two family dwelling  per plan.",
+     "status": "Completed",
+     "issued": "2025-03-16",
+     "completed": "2026-11-24",
+     "cost": "927330.0000",
+     "address": "8608 26TH AVE NW",
+     "zip": "98117",
+     "link": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6966625-CN"
+    }
+   ]
+  },
+  {
    "slug": "david-weisser",
    "name": "David Weisser",
    "permits_total": 1,
@@ -20437,7 +20469,7 @@
    "median_cost": 511514.0,
    "license": {
     "number": "THOMAGL987OC",
-    "status": "ACTIVE",
+    "status": "EXPIRED",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "2002-09-04",
     "expires": "2026-11-27",
@@ -21986,38 +22018,6 @@
      "address": "3215 37TH PL S",
      "zip": "98144",
      "link": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6957362-CN"
-    }
-   ]
-  },
-  {
-   "slug": "davis-built-homes",
-   "name": "Davis Built Homes",
-   "permits_total": 1,
-   "permits_completed": 0,
-   "cities": {
-    "Seattle": {
-     "total": 1,
-     "completed": 0
-    }
-   },
-   "first_year": "2025",
-   "last_year": "2025",
-   "median_cost": 927330.0,
-   "license": null,
-   "permits": [
-    {
-     "permitnum": "6966625-CN",
-     "city": "Seattle",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "Establish use as single family residence with attached accessory dwelling unit  per land use code. Construct new two family dwelling  per plan.",
-     "status": "Issued",
-     "issued": "2025-03-16",
-     "completed": "",
-     "cost": "927330.0000",
-     "address": "8608 26TH AVE NW",
-     "zip": "98117",
-     "link": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6966625-CN"
     }
    ]
   },
