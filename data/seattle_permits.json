@@ -1,7 +1,7 @@
 {
  "city": "Seattle",
  "source": "https://data.seattle.gov/resource/76t5-zqzr.json",
- "fetched_at": "2026-11-30",
+ "fetched_at": "2026-12-07",
  "permits": [
   {
    "permitnum": "3017526-EX",
@@ -51841,7 +51841,7 @@
    "issueddate": "2018-01-25T00:00:00.000",
    "completeddate": "2021-04-21T00:00:00.000",
    "statuscurrent": "Completed",
-   "contractorcompanyname": "The Best Practice Construction Co LLC",
+   "contractorcompanyname": "The Best Practice Construction Co",
    "originaladdress1": "4516 31ST AVE W",
    "originalzip": "98199",
    "latitude": "47.66193537",
@@ -88104,7 +88104,7 @@
    "estprojectcost": "659705.0000",
    "applieddate": "2023-03-15T00:00:00.000",
    "issueddate": "2023-11-27T00:00:00.000",
-   "statuscurrent": "Issued",
+   "statuscurrent": "Expired",
    "originaladdress1": "7524 EARL AVE NW",
    "originalzip": "98117",
    "latitude": "47.68392286",
@@ -160093,6 +160093,7 @@
    "applieddate": "2023-01-17T00:00:00.000",
    "issueddate": "2023-03-28T00:00:00.000",
    "statuscurrent": "Issued",
+   "contractorcompanyname": "Kyle Tong",
    "originaladdress1": "7315 46TH AVE NE",
    "originalzip": "98115",
    "latitude": "47.68205960",
@@ -160495,7 +160496,8 @@
    "estprojectcost": "1000.0000",
    "applieddate": "2022-12-01T00:00:00.000",
    "issueddate": "2023-12-21T00:00:00.000",
-   "statuscurrent": "Issued",
+   "completeddate": "2026-12-02T00:00:00.000",
+   "statuscurrent": "Completed",
    "originaladdress1": "8731 13TH AVE NW",
    "originalzip": "98117",
    "latitude": "47.69331175",
@@ -174042,7 +174044,7 @@
    "estprojectcost": "178007.0000",
    "applieddate": "2023-07-06T00:00:00.000",
    "issueddate": "2023-12-01T00:00:00.000",
-   "statuscurrent": "Issued",
+   "statuscurrent": "Expired",
    "originaladdress1": "7711 34TH AVE SW",
    "originalzip": "98126",
    "latitude": "47.53332264",
@@ -178702,7 +178704,7 @@
    "housingunitsadded": "3.0",
    "estprojectcost": "573532.0000",
    "applieddate": "2025-03-08T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
+   "statuscurrent": "Corrections Required",
    "originaladdress1": "1605 41ST AVE E",
    "originalzip": "98112",
    "latitude": "47.63365929",
@@ -179375,7 +179377,7 @@
    "estprojectcost": "432812.0000",
    "applieddate": "2023-09-22T00:00:00.000",
    "issueddate": "2024-07-17T00:00:00.000",
-   "statuscurrent": "Expired",
+   "statuscurrent": "Issued",
    "originaladdress1": "2605 E FIR ST",
    "originalzip": "98122",
    "latitude": "47.60252926",
@@ -191339,6 +191341,7 @@
    "estprojectcost": "188735.0000",
    "applieddate": "2024-05-07T00:00:00.000",
    "issueddate": "2025-09-10T00:00:00.000",
+   "completeddate": "2026-11-25T00:00:00.000",
    "statuscurrent": "Completed",
    "originaladdress1": "2018 C S INGERSOLL PL",
    "originalzip": "98144",
@@ -200331,7 +200334,7 @@
    "estprojectcost": "848042.0000",
    "applieddate": "2024-10-22T00:00:00.000",
    "issueddate": "2025-06-02T00:00:00.000",
-   "statuscurrent": "Issued",
+   "statuscurrent": "Expired",
    "originaladdress1": "2627 13TH AVE W",
    "originalzip": "98119",
    "latitude": "47.64395091",
@@ -200452,7 +200455,8 @@
    "estprojectcost": "112546.0000",
    "applieddate": "2024-09-10T00:00:00.000",
    "issueddate": "2024-11-20T00:00:00.000",
-   "statuscurrent": "Issued",
+   "completeddate": "2026-12-02T00:00:00.000",
+   "statuscurrent": "Completed",
    "originaladdress1": "1909 N 55TH ST",
    "originalzip": "98103",
    "latitude": "47.66851687",
@@ -201000,7 +201004,8 @@
    "estprojectcost": "754002.0000",
    "applieddate": "2024-10-02T00:00:00.000",
    "issueddate": "2025-06-06T00:00:00.000",
-   "statuscurrent": "Issued",
+   "completeddate": "2026-12-03T00:00:00.000",
+   "statuscurrent": "Completed",
    "originaladdress1": "2135 CONDON WAY W",
    "originalzip": "98199",
    "latitude": "47.63860677",
@@ -203184,7 +203189,7 @@
    "estprojectcost": "45054.0000",
    "applieddate": "2024-08-08T00:00:00.000",
    "issueddate": "2024-10-04T00:00:00.000",
-   "statuscurrent": "Expired",
+   "statuscurrent": "Issued",
    "originaladdress1": "7931 37TH AVE S",
    "originalzip": "98118",
    "latitude": "47.53043128",
@@ -204404,7 +204409,7 @@
    "estprojectcost": "200906.0000",
    "applieddate": "2024-08-22T00:00:00.000",
    "issueddate": "2025-05-27T00:00:00.000",
-   "statuscurrent": "Issued",
+   "statuscurrent": "Expired",
    "originaladdress1": "5101 29TH AVE NE",
    "originalzip": "98105",
    "latitude": "47.66631956",
@@ -213418,7 +213423,7 @@
    "estprojectcost": "514232.0000",
    "applieddate": "2025-03-12T00:00:00.000",
    "issueddate": "2025-06-01T00:00:00.000",
-   "statuscurrent": "Issued",
+   "statuscurrent": "Expired",
    "originaladdress1": "5044 35TH AVE NE",
    "originalzip": "98105",
    "latitude": "47.66622533",
@@ -217304,7 +217309,7 @@
    "housingcategory": "N/A",
    "estprojectcost": "537768.0000",
    "applieddate": "2025-08-01T00:00:00.000",
-   "statuscurrent": "Corrections Required",
+   "statuscurrent": "Reviews In Process",
    "originaladdress1": "2116 SW THISTLE ST",
    "originalzip": "98106",
    "latitude": "47.52845451",
@@ -220959,25 +220964,6 @@
    "longitude": "-122.35874899",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7083746-CN"
-   }
-  },
-  {
-   "permitnum": "7083751-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "Construct north duplex  per plans (Establish use as townhouses and allow a detached accessory dwelling unit while maintaining an existing single-family residence (no work) per the land use code. Construct (2) two-family dwellings  construct addition and substantial alterations to detached garage for a one-family dwelling and associated site work  per plans. Reviews and processing for (3) CN's under 7083751)",
-   "housingcategory": "N/A",
-   "housingunitsadded": "4.0",
-   "estprojectcost": "376325.0000",
-   "applieddate": "2026-03-03T00:00:00.000",
-   "statuscurrent": "Corrections Submitted",
-   "originaladdress1": "917 A DAVIS PL S",
-   "originalzip": "98144",
-   "latitude": "47.59394822",
-   "longitude": "-122.30802695",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7083751-CN"
    }
   },
   {
@@ -227909,7 +227895,7 @@
    "housingunitsadded": "2.0",
    "estprojectcost": "100000.0000",
    "applieddate": "2026-04-21T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
+   "statuscurrent": "Corrections Required",
    "originaladdress1": "8408 36TH AVE SW",
    "originalzip": "98126",
    "latitude": "47.52796309",
@@ -228342,9 +228328,10 @@
    "permittypedesc": "New",
    "description": "Construct new two family dwelling  per plan. (Establish use as single family dwelling unit with an attached accessory dwelling unit and detached accessory dwelling unit  per land use code. Construct new one and two family dwellings  per plan. Review and processing for two records under 7105364-CN)",
    "housingcategory": "N/A",
+   "housingunitsadded": "2.0",
    "estprojectcost": "667418.0000",
    "applieddate": "2025-10-27T00:00:00.000",
-   "statuscurrent": "Corrections Required",
+   "statuscurrent": "Reviews Completed",
    "originaladdress1": "6527 A 32ND AVE NW",
    "originalzip": "98117",
    "latitude": "47.67660352",
@@ -229512,9 +229499,10 @@
    "permittypedesc": "New",
    "description": "Construct new two family dwelling  per plan.  (Establish use as single family residence with attached and detached accessory dwelling units  per land use code.  Construct new one and two family dwellings  per plan.  Review and processing for two records under 7110269-CN).",
    "housingcategory": "N/A",
+   "housingunitsadded": "2.0",
    "estprojectcost": "591848.0000",
    "applieddate": "2025-11-04T00:00:00.000",
-   "statuscurrent": "Corrections Required",
+   "statuscurrent": "Reviews In Process",
    "originaladdress1": "6525 A 32ND AVE NW",
    "originalzip": "98117",
    "latitude": "47.67659542",
@@ -229588,7 +229576,8 @@
    "housingunitsadded": "2.0",
    "estprojectcost": "440576.0000",
    "applieddate": "2026-04-20T00:00:00.000",
-   "statuscurrent": "Ready for Issuance",
+   "issueddate": "2026-11-30T00:00:00.000",
+   "statuscurrent": "Issued",
    "originaladdress1": "13757 A 1ST AVE NW",
    "originalzip": "98177",
    "latitude": "47.73021161",
@@ -230050,7 +230039,8 @@
    "housingunitsadded": "2.0",
    "estprojectcost": "346499.0000",
    "applieddate": "2025-11-16T00:00:00.000",
-   "statuscurrent": "Ready for Issuance",
+   "issueddate": "2026-12-01T00:00:00.000",
+   "statuscurrent": "Issued",
    "originaladdress1": "1010 A S SULLIVAN ST",
    "originalzip": "98108",
    "latitude": "47.52764805",
@@ -230543,6 +230533,7 @@
    "permittypedesc": "New",
    "description": "Construct new one family dwelling  per plan. (Establish use as single family residence with attached and detached accessory dwelling units per land use code. Construct new one and two family dwellings  per plan. Review and processing for two records under 7105364-CN)",
    "housingcategory": "N/A",
+   "housingunitsadded": "1.0",
    "estprojectcost": "183310.0000",
    "statuscurrent": "Ready for Intake",
    "originaladdress1": "6527 C 32ND AVE NW",
@@ -230939,6 +230930,7 @@
    "permittypedesc": "New",
    "description": "Construct new one family dwelling  per plan.  (Establish use as single family residence with attached and detached accessory dwelling units  per land use code.  Construct new one and two family dwellings  per plan.  Review and processing for two records under 7110269-CN).",
    "housingcategory": "N/A",
+   "housingunitsadded": "1.0",
    "estprojectcost": "170455.0000",
    "applieddate": "2025-11-04T00:00:00.000",
    "statuscurrent": "Application Completed",
@@ -231661,7 +231653,8 @@
    "estprojectcost": "110284.0000",
    "applieddate": "2025-12-29T00:00:00.000",
    "issueddate": "2026-03-17T00:00:00.000",
-   "statuscurrent": "Issued",
+   "completeddate": "2026-12-01T00:00:00.000",
+   "statuscurrent": "Inspections Completed",
    "originaladdress1": "8704 26TH AVE NW",
    "originalzip": "98117",
    "latitude": "47.69226561",
@@ -232398,7 +232391,8 @@
    "estprojectcost": "100000.0000",
    "applieddate": "2026-01-06T00:00:00.000",
    "issueddate": "2026-02-26T00:00:00.000",
-   "statuscurrent": "Issued",
+   "completeddate": "2026-12-03T00:00:00.000",
+   "statuscurrent": "Completed",
    "originaladdress1": "2008 1ST AVE N",
    "originalzip": "98109",
    "latitude": "47.63687893",
@@ -232994,7 +232988,7 @@
    "description": "DESIGN ADDITION TO EXISTING S.F.R.  ESTABLISH AADU  COMBINE PARCELS 0868001548 & 0868001545",
    "housingcategory": "Single-Family Add/Alt",
    "estprojectcost": "650000.0000",
-   "statuscurrent": "Scheduled",
+   "statuscurrent": "Additional Info Requested",
    "originaladdress1": "1885 NW BLUE RIDGE DR",
    "originalzip": "98177",
    "latitude": "47.70497364",
@@ -233639,7 +233633,7 @@
    "housingunitsadded": "1.0",
    "estprojectcost": "252731.0000",
    "applieddate": "2026-08-03T00:00:00.000",
-   "statuscurrent": "Reviews Completed",
+   "statuscurrent": "Ready for Issuance",
    "originaladdress1": "2806 SW WEBSTER ST",
    "originalzip": "98126",
    "latitude": "47.53568413",
@@ -234196,44 +234190,6 @@
    }
   },
   {
-   "permitnum": "7129191-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "Construct south duplex  per plans (Establish use as townhouses and allow a detached accessory dwelling unit while maintaining an existing single-family residence (no work) per the land use code. Construct (2) two-family dwellings  construct addition and substantial alterations to detached garage for a one-family dwelling and associated site work  per plans. Reviews and processing for (3) CN's under 7083751)",
-   "housingcategory": "N/A",
-   "housingunitsadded": "4.0",
-   "estprojectcost": "442986.0000",
-   "applieddate": "2026-03-03T00:00:00.000",
-   "statuscurrent": "Application Completed",
-   "originaladdress1": "919 A DAVIS PL S",
-   "originalzip": "98144",
-   "latitude": "47.59385334",
-   "longitude": "-122.30795045",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7129191-CN"
-   }
-  },
-  {
-   "permitnum": "7129192-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "Construct addition and substantial alterations to detached garage for a one-family dwelling  per plans (Establish use as townhouses and allow a detached accessory dwelling unit while maintaining an existing single-family residence (no work) per the land use code. Construct (2) two-family dwellings  construct addition and substantial alterations to detached garage for a one-family dwelling and associated site work  per plans. Reviews and processing for (3) CN's under 7083751)",
-   "housingcategory": "N/A",
-   "housingunitsadded": "4.0",
-   "estprojectcost": "107574.0000",
-   "applieddate": "2026-03-03T00:00:00.000",
-   "statuscurrent": "Application Completed",
-   "originaladdress1": "921 DAVIS PL S",
-   "originalzip": "98144",
-   "latitude": "47.59390555",
-   "longitude": "-122.30770342",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7129192-CN"
-   }
-  },
-  {
    "permitnum": "7129382-CN",
    "permitclass": "Single Family/Duplex",
    "permitclassmapped": "Residential",
@@ -234457,7 +234413,7 @@
    "housingcategory": "N/A",
    "estprojectcost": "715479.0000",
    "applieddate": "2026-10-15T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
+   "statuscurrent": "Corrections Required",
    "originaladdress1": "930 N 71ST ST",
    "originalzip": "98103",
    "latitude": "47.68051464",
@@ -234752,22 +234708,6 @@
    }
   },
   {
-   "permitnum": "7133205-DM",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "description": "CONSTRUCT (2) THREE-STORY SINGLE FAMILY DWELLINGS WITH BASEMENTS AND 2) THREE-STORY SINGLE FAMILY DWELLINGS WITH ATTACHED ACCESSORY DWELLINGS IN THEIR BASEMENTS. PARKING IS PROVIDED FOR TWO OF THE SINGLE FAMILY DWELLINGS WITH ACCESS FROM NE 62ND STREET.",
-   "housingcategory": "N/A",
-   "estprojectcost": "1700000.0000",
-   "statuscurrent": "Scheduled",
-   "originaladdress1": "6057 44TH AVE NE",
-   "originalzip": "98115",
-   "latitude": "47.67379011",
-   "longitude": "-122.28123496",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7133205-DM"
-   }
-  },
-  {
    "permitnum": "7133438-CN",
    "permitclass": "Single Family/Duplex",
    "permitclassmapped": "Residential",
@@ -234905,7 +234845,7 @@
    "housingcategory": "N/A",
    "estprojectcost": "376906.0000",
    "applieddate": "2026-06-12T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
+   "statuscurrent": "Corrections Required",
    "originaladdress1": "13240 B 3RD AVE NW",
    "originalzip": "98177",
    "latitude": "47.72629145",
@@ -235773,23 +235713,6 @@
    }
   },
   {
-   "permitnum": "7140449-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "The plan is to do a major remodel of the existing house and to add a DADU in the rear based on a pre-approved plan.  Let me know if this requires a separate pre-app.",
-   "housingcategory": "N/A",
-   "estprojectcost": "475000.0000",
-   "statuscurrent": "Scheduled and Submitted",
-   "originaladdress1": "4609 CORLISS AVE N",
-   "originalzip": "98103",
-   "latitude": "47.66301430",
-   "longitude": "-122.33162962",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7140449-CN"
-   }
-  },
-  {
    "permitnum": "7140454-DM",
    "permitclass": "Single Family/Duplex",
    "permitclassmapped": "Residential",
@@ -235894,6 +235817,24 @@
    "longitude": "-122.29019380",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7141152-CN"
+   }
+  },
+  {
+   "permitnum": "7141157-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "Addition/Alteration",
+   "description": "Construct new one-family dwelling (Middle DADU 1)  per plan. (Establish use as housing for two detached dwelling units  per land use code. Existing detached dwelling to remain. Construct 2 new one-family dwellings  per plan. Review and processing for 2 records under 7141157-CN).",
+   "housingcategory": "Single-Family Add/Alt",
+   "estprojectcost": "203415.0000",
+   "applieddate": "2026-08-12T00:00:00.000",
+   "statuscurrent": "Reviews In Process",
+   "originaladdress1": "10749 A DAYTON AVE N",
+   "originalzip": "98133",
+   "latitude": "47.70827615",
+   "longitude": "-122.35327086",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7141157-CN"
    }
   },
   {
@@ -236144,7 +236085,8 @@
    "housingcategory": "N/A",
    "housingunitsadded": "2.0",
    "estprojectcost": "217587.0000",
-   "statuscurrent": "Ready for Intake",
+   "applieddate": "2026-12-02T00:00:00.000",
+   "statuscurrent": "Reviews In Process",
    "originaladdress1": "12021 23RD AVE NE",
    "originalzip": "98125",
    "latitude": "47.71637461",
@@ -236161,7 +236103,7 @@
    "description": "Add new DADU to rear yard of lot. Existing garage to be removed.",
    "housingcategory": "Single-Family Add/Alt",
    "estprojectcost": "231178.0000",
-   "statuscurrent": "Additional Info Requested",
+   "statuscurrent": "Scheduled",
    "originaladdress1": "3327 25TH AVE S",
    "originalzip": "98144",
    "latitude": "47.57322711",
@@ -236196,7 +236138,7 @@
    "housingcategory": "Single-Family Add/Alt",
    "estprojectcost": "75000.0000",
    "applieddate": "2026-09-02T00:00:00.000",
-   "statuscurrent": "Corrections Required",
+   "statuscurrent": "Reviews In Process",
    "originaladdress1": "5635 30TH AVE SW",
    "originalzip": "98126",
    "latitude": "47.55084934",
@@ -236264,8 +236206,9 @@
    "permittypedesc": "New",
    "description": "construct new 2-story sf residence over 1-story AADU + 1-car garage  along with site  civil  and landscaping work for same.  No demolition is required for this project.  This is one of a 5-lot residential development.",
    "housingcategory": "N/A",
-   "estprojectcost": "1000000.0000",
-   "statuscurrent": "Scheduled",
+   "estprojectcost": "474383.0000",
+   "applieddate": "2026-12-02T00:00:00.000",
+   "statuscurrent": "Reviews In Process",
    "originaladdress1": "3543 B S MORGAN ST",
    "originalzip": "98118",
    "latitude": "47.54395380",
@@ -236588,22 +236531,6 @@
    }
   },
   {
-   "permitnum": "7148022-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "construct new 2-story sf residence over 1-story AADU + 1-car garage  along with site  civil  and landscaping work for same.  No demolition is required for this project.  This is one of a 5-lot residential development.",
-   "housingcategory": "N/A",
-   "estprojectcost": "1000000.0000",
-   "statuscurrent": "Scheduled",
-   "originaladdress1": "3543 S MORGAN ST",
-   "latitude": "47.54413286",
-   "longitude": "-122.28688764",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148022-CN"
-   }
-  },
-  {
    "permitnum": "7148079-EX",
    "permitclass": "Single Family/Duplex",
    "permitclassmapped": "Residential",
@@ -236635,40 +236562,6 @@
    "longitude": "-122.37403429",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148091-EX"
-   }
-  },
-  {
-   "permitnum": "7148164-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "CONSTRUCT NEW 2-STORY SF RESIDENCE OVER 1-STORY AADU + 1 CAR GARAGE  WITH PAVED DRIVEWAY.  ALL REQUIRED UTILITY WORK FOR SAME.  LOT V IS ONE OF A 5-LOT DEVELOPMENT  WHICH WILL TOTAL (3) UNITS OF THIS DESIGN AND (2) UNITS OF A DIFFERENT DESIGN.NO DEMOLITION IS REQUIRED  HOWEVER A FEW TREE WILL NEED TO BE REMOVED.",
-   "housingcategory": "N/A",
-   "estprojectcost": "1000000.0000",
-   "statuscurrent": "Scheduled",
-   "originaladdress1": "3543 B S MORGAN ST",
-   "originalzip": "98118",
-   "latitude": "47.54395380",
-   "longitude": "-122.28692644",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148164-CN"
-   }
-  },
-  {
-   "permitnum": "7148165-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "Construct new 2-story sf residence over 1-story AADU plus 1-car garage  along with site and utility work for same.  This project is part of a 5-lot development.  No demolition is required  but some trees will need to be removed.",
-   "housingcategory": "N/A",
-   "estprojectcost": "1000000.0000",
-   "statuscurrent": "Scheduled",
-   "originaladdress1": "3543 C S MORGAN ST",
-   "originalzip": "98118",
-   "latitude": "47.54386606",
-   "longitude": "-122.28692560",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7148165-CN"
    }
   },
   {
@@ -236957,7 +236850,7 @@
    "housingunitsadded": "1.0",
    "estprojectcost": "103577.0000",
    "applieddate": "2026-10-08T00:00:00.000",
-   "statuscurrent": "Corrections Required",
+   "statuscurrent": "Reviews In Process",
    "originaladdress1": "1725 NE 107TH ST",
    "originalzip": "98125",
    "latitude": "47.70653717",
@@ -237156,23 +237049,6 @@
    }
   },
   {
-   "permitnum": "7154025-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "construct new 2-story sf residence over 1-story AADU + 1-car garage  along with site  civil  and landscaping work for same.  No demolition is required for this project.  This is one of a 5-lot residential development.",
-   "housingcategory": "N/A",
-   "estprojectcost": "1000000.0000",
-   "statuscurrent": "Scheduled",
-   "originaladdress1": "3543 B S MORGAN ST",
-   "originalzip": "98118",
-   "latitude": "47.54395380",
-   "longitude": "-122.28692644",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7154025-CN"
-   }
-  },
-  {
    "permitnum": "7154028-CN",
    "permitclass": "Single Family/Duplex",
    "permitclassmapped": "Residential",
@@ -237205,23 +237081,6 @@
    "longitude": "-122.35892570",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7154064-CN"
-   }
-  },
-  {
-   "permitnum": "7154180-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "Adding a 2-story  1 500 sq ft DADU with an attached garage on the north portion of the property",
-   "housingcategory": "N/A",
-   "estprojectcost": "290000.0000",
-   "statuscurrent": "Scheduled",
-   "originaladdress1": "4642 S FONTANELLE ST",
-   "originalzip": "98118",
-   "latitude": "47.53612764",
-   "longitude": "-122.27333083",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7154180-CN"
    }
   },
   {
@@ -237378,31 +237237,14 @@
    "housingunitsadded": "1.0",
    "estprojectcost": "233235.0000",
    "applieddate": "2026-08-03T00:00:00.000",
-   "statuscurrent": "Reviews Completed",
+   "issueddate": "2026-11-30T00:00:00.000",
+   "statuscurrent": "Issued",
    "originaladdress1": "2804 SW WEBSTER ST",
    "originalzip": "98126",
    "latitude": "47.53568581",
    "longitude": "-122.36889747",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7155272-CN"
-   }
-  },
-  {
-   "permitnum": "7155297-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "Build 2 buildings  1 dadu to replace the garage 1000-12000 sqft facing S Shelton St  2 townhouses 1400-1500 sqft facing 15th Ave S.",
-   "housingcategory": "N/A",
-   "housingunitsadded": "3.0",
-   "estprojectcost": "900000.0000",
-   "statuscurrent": "Scheduled and Submitted",
-   "originaladdress1": "1357 S SHELTON ST",
-   "originalzip": "98108",
-   "latitude": "47.55774954",
-   "longitude": "-122.31368224",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7155297-CN"
    }
   },
   {
@@ -237485,10 +237327,10 @@
    "estprojectcost": "261321.0000",
    "applieddate": "2026-10-29T00:00:00.000",
    "statuscurrent": "Reviews In Process",
-   "originaladdress1": "12320 20TH AVE NE",
+   "originaladdress1": "12322 20TH AVE NE",
    "originalzip": "98125",
-   "latitude": "47.71823464",
-   "longitude": "-122.30696991",
+   "latitude": "47.71823750",
+   "longitude": "-122.30675542",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7155725-CN"
    }
@@ -237671,13 +237513,31 @@
    "housingcategory": "Single-Family Add/Alt",
    "estprojectcost": "252193.0000",
    "applieddate": "2026-10-14T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
+   "statuscurrent": "Corrections Required",
    "originaladdress1": "4252 S FRONTENAC ST",
    "originalzip": "98118",
    "latitude": "47.53999716",
    "longitude": "-122.27855607",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7157216-CN"
+   }
+  },
+  {
+   "permitnum": "7157612-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "Addition/Alteration",
+   "description": "Construct new one-family dwelling (West DADU 2)  per plan. (Establish use as housing for two detached dwelling units  per land use code. Existing detached dwelling to remain. Construct 2 new one-family dwellings  per plan. Review and processing for 2 records under 7141157-CN)",
+   "housingcategory": "Single-Family Add/Alt",
+   "estprojectcost": "183309.0000",
+   "applieddate": "2026-08-12T00:00:00.000",
+   "statuscurrent": "Application Completed",
+   "originaladdress1": "10749 B DAYTON AVE N",
+   "originalzip": "98133",
+   "latitude": "47.70824835",
+   "longitude": "-122.35337373",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7157612-CN"
    }
   },
   {
@@ -238041,7 +237901,7 @@
    "housingunitsadded": "0.0",
    "estprojectcost": "80000.0000",
    "applieddate": "2026-10-08T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
+   "statuscurrent": "Corrections Required",
    "originaladdress1": "8910 25TH AVE NE",
    "originalzip": "98115",
    "latitude": "47.69341972",
@@ -238177,7 +238037,8 @@
    "housingunitsadded": "0.0",
    "estprojectcost": "214792.0000",
    "applieddate": "2026-10-07T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
+   "issueddate": "2026-12-02T00:00:00.000",
+   "statuscurrent": "Issued",
    "originaladdress1": "4818 SW FINDLAY ST",
    "originalzip": "98136",
    "latitude": "47.55236656",
@@ -238244,7 +238105,7 @@
    "description": "Demolish existing SFR. Construct 4 new units - 3 SFR + 1 AADU with parking provided via new driveway",
    "housingcategory": "N/A",
    "estprojectcost": "850000.0000",
-   "statuscurrent": "Additional Info Requested",
+   "statuscurrent": "Scheduled",
    "originaladdress1": "8617 15TH AVE NE",
    "originalzip": "98115",
    "latitude": "47.69178246",
@@ -239001,7 +238862,7 @@
    "housingcategory": "Single-Family Add/Alt",
    "housingunitsadded": "1.0",
    "estprojectcost": "70000.0000",
-   "statuscurrent": "Additional Info Requested",
+   "statuscurrent": "Scheduled",
    "originaladdress1": "2341 N 55TH ST",
    "originalzip": "98103",
    "latitude": "47.66846539",
@@ -239265,24 +239126,6 @@
    }
   },
   {
-   "permitnum": "7166154-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "Addition/Alteration",
-   "description": "CONSTRUCTION OF AN ATTACHED ACCESSORY DWELLING UNIT ADDITION BEHIND AN EXISTING SINGLE-FAMILY RESIDENCE. THE ATTACHED ACCESSORY DWELLING UNIT IS PROPOSED TO BE A TWO STORY ADDITION WITH A TWO CAR GARAGE ON THE MAIN LEVEL AND A ONE BEDROOM UNIT ABOVE.",
-   "housingcategory": "Single-Family Add/Alt",
-   "housingunitsadded": "1.0",
-   "estprojectcost": "220000.0000",
-   "statuscurrent": "Scheduled",
-   "originaladdress1": "7746 18TH AVE NE",
-   "originalzip": "98115",
-   "latitude": "47.68623359",
-   "longitude": "-122.30865527",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7166154-CN"
-   }
-  },
-  {
    "permitnum": "7166206-CN",
    "permitclass": "Single Family/Duplex",
    "permitclassmapped": "Residential",
@@ -239376,7 +239219,7 @@
    "housingcategory": "N/A",
    "estprojectcost": "185917.0000",
    "applieddate": "2026-10-20T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
+   "statuscurrent": "Corrections Required",
    "originaladdress1": "213 NW 140TH ST",
    "originalzip": "98177",
    "latitude": "47.73036808",
@@ -239687,11 +239530,11 @@
    "housingcategory": "Single-Family Add/Alt",
    "estprojectcost": "185917.0000",
    "applieddate": "2026-10-16T00:00:00.000",
-   "statuscurrent": "Reviews In Process",
-   "originaladdress1": "6079 WELLESLEY WAY NE",
+   "statuscurrent": "Corrections Submitted",
+   "originaladdress1": "6081 WELLESLEY WAY NE",
    "originalzip": "98115",
-   "latitude": "47.67544535",
-   "longitude": "-122.27761466",
+   "latitude": "47.67543671",
+   "longitude": "-122.27779965",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7167892-CN"
    }
@@ -239800,27 +239643,10 @@
    }
   },
   {
-   "permitnum": "7168429-CN",
-   "permitclass": "Single Family/Duplex",
-   "permitclassmapped": "Residential",
-   "permittypedesc": "New",
-   "description": "Propose to construct 1 new DADU in eastern half of the lot.",
-   "housingcategory": "N/A",
-   "estprojectcost": "250000.0000",
-   "statuscurrent": "Scheduled and Submitted",
-   "originaladdress1": "4942 BEACON AVE S",
-   "originalzip": "98108",
-   "latitude": "47.55684538",
-   "longitude": "-122.30325352",
-   "link": {
-    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7168429-CN"
-   }
-  },
-  {
    "permitnum": "7168430-DM",
    "permitclass": "Single Family/Duplex",
    "permitclassmapped": "Residential",
-   "description": "Propose to construct 1 new DADU in eastern half of the lot.",
+   "description": "Demolish existing detached garage  accessory to existing one-family dwelling as separate project to work covered under 7168429-CN to construct new garage and detached accessory dwelling unit (DADU).  Not needed for accessory structure unless it is going to be done separately and inspected separately from construction permit.",
    "housingcategory": "N/A",
    "estprojectcost": "250000.0000",
    "statuscurrent": "Additional Info Requested",
@@ -239944,10 +239770,10 @@
    "estprojectcost": "268847.0000",
    "applieddate": "2026-10-29T00:00:00.000",
    "statuscurrent": "Application Completed",
-   "originaladdress1": "12320 20TH AVE NE",
+   "originaladdress1": "12324 20TH AVE NE",
    "originalzip": "98125",
-   "latitude": "47.71823464",
-   "longitude": "-122.30696991",
+   "latitude": "47.71825132",
+   "longitude": "-122.30663686",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7169810-CN"
    }
@@ -240159,11 +239985,11 @@
    "permitnum": "7171832-EX",
    "permitclass": "Single Family/Duplex",
    "permitclassmapped": "Residential",
-   "permittypedesc": "Relief from Prohibition on Steep Slope",
+   "permittypedesc": "Environmentally Critical Area Exemption",
    "description": "New DADU to front of lot",
    "housingcategory": "N/A",
    "estprojectcost": "220997.6900",
-   "statuscurrent": "Application Completed",
+   "statuscurrent": "Completed",
    "originaladdress1": "3046 24TH AVE W",
    "originalzip": "98199",
    "latitude": "47.64795868",
@@ -240299,7 +240125,7 @@
    "description": "This parcel is being developed to provide two DADUs behind the existing single-family residence. The existing residence will remain  and no work is proposed west of the existing home  within the ECA steep slope or buffer.",
    "housingcategory": "N/A",
    "estprojectcost": "475968.0000",
-   "statuscurrent": "Application Completed",
+   "statuscurrent": "Reviews In Process",
    "originaladdress1": "5920 39TH AVE SW",
    "originalzip": "98136",
    "latitude": "47.54951607",
@@ -240333,7 +240159,7 @@
    "description": "New DADU in NE corner of site",
    "housingcategory": "N/A",
    "estprojectcost": "300000.0000",
-   "statuscurrent": "Application Completed",
+   "statuscurrent": "Reviews In Process",
    "originaladdress1": "2716 47TH AVE SW",
    "originalzip": "98116",
    "latitude": "47.57883288",
@@ -240409,6 +240235,176 @@
    "longitude": "-122.34912059",
    "link": {
     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7173857-CN"
+   }
+  },
+  {
+   "permitnum": "7174172-EX",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "Modification to Submittal Requirements",
+   "description": "Laundry and ADU addition to existing single family home.",
+   "housingcategory": "N/A",
+   "estprojectcost": "158000.0000",
+   "statuscurrent": "Application Completed",
+   "originaladdress1": "4041 30TH AVE S",
+   "originalzip": "98108",
+   "latitude": "47.56686519",
+   "longitude": "-122.29450983",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174172-EX"
+   }
+  },
+  {
+   "permitnum": "7174255-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "New",
+   "description": "Construct two new single-family residences via a Unit Lot Subdivision  one including an accessory dwelling unit for a total of three units on the vacant lot adjacent to the north of 5041 Lake Washington Blvd S  PIN:6616500025",
+   "housingcategory": "N/A",
+   "housingunitsadded": "3.0",
+   "estprojectcost": "1800000.0000",
+   "statuscurrent": "Additional Info Requested",
+   "originaladdress1": "5031 LAKE WASHINGTON BLVD S",
+   "originalzip": "98118",
+   "latitude": "47.55609326",
+   "longitude": "-122.26244349",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174255-CN"
+   }
+  },
+  {
+   "permitnum": "7174318-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "New",
+   "description": "Construct new DADU",
+   "housingcategory": "N/A",
+   "estprojectcost": "250000.0000",
+   "statuscurrent": "Scheduled",
+   "originaladdress1": "5522 12th AVE NE",
+   "latitude": "47.66924756",
+   "longitude": "-122.31493283",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174318-CN"
+   }
+  },
+  {
+   "permitnum": "7174480-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "Addition/Alteration",
+   "description": "Convert the basement of an existing single-family residence into an attached accessory dwelling unit (AADU)  using the existing main-floor/basement configuration and existing separate front and rear entrances for each unit. Work is limited to interior alterations: new kitchen in the lower unit  a separate electrical panel (and meter) serving the lower unit  fire separation between units  smoke/CO alarms in each unit  and new washer/dryer hook ups in the upper unit. Exterior work is limited to m",
+   "housingcategory": "Single-Family Add/Alt",
+   "housingunitsadded": "1.0",
+   "estprojectcost": "100000.0000",
+   "statuscurrent": "Additional Info Requested",
+   "originaladdress1": "2715 22nd AVE S",
+   "latitude": "47.57871472",
+   "longitude": "-122.30465359",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174480-CN"
+   }
+  },
+  {
+   "permitnum": "7174662-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "New",
+   "description": "CONSTRUCT (1) SFR AND (1) ADU WITH (1) GARAGE",
+   "housingcategory": "N/A",
+   "estprojectcost": "670000.0000",
+   "statuscurrent": "Additional Info Requested",
+   "originaladdress1": "3106 E JEFFERSON ST",
+   "originalzip": "98122",
+   "latitude": "47.60629869",
+   "longitude": "-122.29214650",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174662-CN"
+   }
+  },
+  {
+   "permitnum": "7174669-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "New",
+   "description": "DEMO EXISTING GARAGE AND CONSTRUCT A DADU PER PLAN. UNDER 1500 SF NEW/REPLACED HARD SURFACE.",
+   "housingcategory": "N/A",
+   "housingunitsadded": "1.0",
+   "estprojectcost": "200000.0000",
+   "statuscurrent": "Additional Info Requested",
+   "originaladdress1": "3831 47TH AVE SW",
+   "originalzip": "98116",
+   "latitude": "47.56925568",
+   "longitude": "-122.39241809",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174669-CN"
+   }
+  },
+  {
+   "permitnum": "7174670-DM",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "description": "DEMO EXISTING GARAGE AND CONSTRUCT A DADU PER PLAN. UNDER 1500 SF NEW/REPLACED HARD SURFACE.",
+   "housingcategory": "N/A",
+   "housingunitsadded": "1.0",
+   "estprojectcost": "200000.0000",
+   "statuscurrent": "Additional Info Requested",
+   "originaladdress1": "3831 47TH AVE SW",
+   "originalzip": "98116",
+   "latitude": "47.56925568",
+   "longitude": "-122.39241809",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174670-DM"
+   }
+  },
+  {
+   "permitnum": "7174703-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "Addition/Alteration",
+   "description": "CONVERSION OF THE EXISTING GARAGE TO ADU. INTERIOR ALTERATIONS AND RECONFIGURATION OF EXISTING SPACES ASSHOWN ON THE PLANS.",
+   "housingcategory": "Single-Family Add/Alt",
+   "estprojectcost": "35000.0000",
+   "statuscurrent": "Additional Info Requested",
+   "originaladdress1": "5467 18th AVE SW",
+   "latitude": "47.55189005",
+   "longitude": "-122.35770959",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174703-CN"
+   }
+  },
+  {
+   "permitnum": "7174723-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "Addition/Alteration",
+   "description": "Convert existing basement into Attached ADU. Lower floor to meet proper head height.",
+   "housingcategory": "Single-Family Add/Alt",
+   "estprojectcost": "180000.0000",
+   "statuscurrent": "Scheduled",
+   "originaladdress1": "6017 8TH AVE NE",
+   "originalzip": "98115",
+   "latitude": "47.67281689",
+   "longitude": "-122.32035541",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174723-CN"
+   }
+  },
+  {
+   "permitnum": "7174749-CN",
+   "permitclass": "Single Family/Duplex",
+   "permitclassmapped": "Residential",
+   "permittypedesc": "New",
+   "description": "New Construction of DADU",
+   "housingcategory": "N/A",
+   "estprojectcost": "301000.0000",
+   "statuscurrent": "Additional Info Requested",
+   "originaladdress1": "3415 62ND AVE SW",
+   "originalzip": "98116",
+   "latitude": "47.57365727",
+   "longitude": "-122.41243635",
+   "link": {
+    "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7174749-CN"
    }
   }
  ]

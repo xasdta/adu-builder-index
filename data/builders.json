@@ -6,8 +6,8 @@
   ],
   "by_city": {
    "Seattle": {
-    "total": 12312,
-    "completed": 7070,
+    "total": 12311,
+    "completed": 7075,
     "permits_by_year": {
      "2010": 157,
      "2011": 117,
@@ -25,7 +25,7 @@
      "2023": 1031,
      "2024": 932,
      "2025": 1034,
-     "2026": 397
+     "2026": 401
     }
    },
    "Bellevue": {
@@ -41,9 +41,9 @@
     }
    }
   },
-  "total_permits": 12532,
-  "completed_permits": 7118,
-  "attributed_permits": 822,
+  "total_permits": 12531,
+  "completed_permits": 7123,
+  "attributed_permits": 823,
   "builders_listed": 589,
   "permits_by_year": {
    "2010": 157,
@@ -62,9 +62,9 @@
    "2023": 1040,
    "2024": 955,
    "2025": 1070,
-   "2026": 449
+   "2026": 453
   },
-  "generated": "2026-11-30"
+  "generated": "2026-12-07"
  },
  "builders": [
   {
@@ -12174,8 +12174,8 @@
    ]
   },
   {
-   "slug": "the-best-practice-construction-co-llc",
-   "name": "The Best Practice Construction Co LLC",
+   "slug": "the-best-practice-construction-co",
+   "name": "The Best Practice Construction Co",
    "permits_total": 1,
    "permits_completed": 1,
    "cities": {
@@ -19470,6 +19470,52 @@
    ]
   },
   {
+   "slug": "kyle-tong",
+   "name": "Kyle Tong",
+   "permits_total": 2,
+   "permits_completed": 0,
+   "cities": {
+    "Seattle": {
+     "total": 2,
+     "completed": 0
+    }
+   },
+   "first_year": "2023",
+   "last_year": "2025",
+   "median_cost": 600000.0,
+   "license": null,
+   "permits": [
+    {
+     "permitnum": "7074538-CN",
+     "city": "Seattle",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Allow attached accessory dwelling unit to existing single-family residence  per plan.  Construct as substantial alterations for voluntary seismic retrofit and to finish basement as dwelling unit  per plan.",
+     "status": "Issued",
+     "issued": "2025-06-23",
+     "completed": "",
+     "cost": "120468.0000",
+     "address": "1215 B NE 64TH ST",
+     "zip": "98115",
+     "link": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7074538-CN"
+    },
+    {
+     "permitnum": "6935154-CN",
+     "city": "Seattle",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Allow new attached accessory dwelling unit to existing single family use per land use code. Construct addition and substantial alterations for a single family dwelling  per plan.",
+     "status": "Issued",
+     "issued": "2023-03-28",
+     "completed": "",
+     "cost": "600000.0000",
+     "address": "7315 46TH AVE NE",
+     "zip": "98115",
+     "link": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6935154-CN"
+    }
+   ]
+  },
+  {
    "slug": "side-by-side-ventures-dba-rock-solid-construction",
    "name": "Side By Side Ventures Dba Rock Solid Construction",
    "permits_total": 2,
@@ -22214,38 +22260,6 @@
    ]
   },
   {
-   "slug": "kyle-tong",
-   "name": "Kyle Tong",
-   "permits_total": 1,
-   "permits_completed": 0,
-   "cities": {
-    "Seattle": {
-     "total": 1,
-     "completed": 0
-    }
-   },
-   "first_year": "2025",
-   "last_year": "2025",
-   "median_cost": 120468.0,
-   "license": null,
-   "permits": [
-    {
-     "permitnum": "7074538-CN",
-     "city": "Seattle",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "Allow attached accessory dwelling unit to existing single-family residence  per plan.  Construct as substantial alterations for voluntary seismic retrofit and to finish basement as dwelling unit  per plan.",
-     "status": "Issued",
-     "issued": "2025-06-23",
-     "completed": "",
-     "cost": "120468.0000",
-     "address": "1215 B NE 64TH ST",
-     "zip": "98115",
-     "link": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7074538-CN"
-    }
-   ]
-  },
-  {
    "slug": "digs-wa-eric-dexter",
    "name": "Digs Wa- Eric Dexter",
    "permits_total": 1,
@@ -22365,7 +22379,7 @@
    "median_cost": null,
    "license": {
     "number": "LNLBUBL821PH",
-    "status": "ACTIVE",
+    "status": "SUSPENDED",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "2018-10-08",
     "expires": "2028-11-03",
