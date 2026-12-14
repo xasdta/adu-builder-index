@@ -1,7 +1,7 @@
 {
  "city": "Bellevue",
  "source": "https://services1.arcgis.com/EYzEZbDhXZjURPbP/arcgis/rest/services/Bellevue_Permit/FeatureServer/0/query",
- "fetched_at": "2026-12-07",
+ "fetched_at": "2026-12-14",
  "permits": [
   {
    "permitnum": "26 120910 BS",

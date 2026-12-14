@@ -6,8 +6,8 @@
   ],
   "by_city": {
    "Seattle": {
-    "total": 12311,
-    "completed": 7075,
+    "total": 12324,
+    "completed": 7087,
     "permits_by_year": {
      "2010": 157,
      "2011": 117,
@@ -25,7 +25,7 @@
      "2023": 1031,
      "2024": 932,
      "2025": 1034,
-     "2026": 401
+     "2026": 407
     }
    },
    "Bellevue": {
@@ -41,10 +41,10 @@
     }
    }
   },
-  "total_permits": 12531,
-  "completed_permits": 7123,
-  "attributed_permits": 823,
-  "builders_listed": 589,
+  "total_permits": 12544,
+  "completed_permits": 7135,
+  "attributed_permits": 824,
+  "builders_listed": 590,
   "permits_by_year": {
    "2010": 157,
    "2011": 117,
@@ -62,9 +62,9 @@
    "2023": 1040,
    "2024": 955,
    "2025": 1070,
-   "2026": 453
+   "2026": 459
   },
-  "generated": "2026-12-07"
+  "generated": "2026-12-14"
  },
  "builders": [
   {
@@ -18173,7 +18173,7 @@
    "median_cost": null,
    "license": {
     "number": "ALLWAAC074C3",
-    "status": "ACTIVE",
+    "status": "SUSPENDED",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "1993-02-23",
     "expires": "2028-05-08",
@@ -18325,7 +18325,7 @@
    "median_cost": null,
    "license": {
     "number": "INSIGCL862RZ",
-    "status": "SUSPENDED",
+    "status": "EXPIRED",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "2014-12-09",
     "expires": "2026-12-09",
@@ -18528,7 +18528,7 @@
     "status": "ACTIVE",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "2008-12-16",
-    "expires": "2026-12-16",
+    "expires": "2028-12-16",
     "city": "KIRKLAND",
     "ubi": "602883322"
    },
@@ -22228,6 +22228,38 @@
    ]
   },
   {
+   "slug": "patrick-joy",
+   "name": "Patrick Joy",
+   "permits_total": 1,
+   "permits_completed": 0,
+   "cities": {
+    "Seattle": {
+     "total": 1,
+     "completed": 0
+    }
+   },
+   "first_year": "2026",
+   "last_year": "2026",
+   "median_cost": 132249.0,
+   "license": null,
+   "permits": [
+    {
+     "permitnum": "7045204-CN",
+     "city": "Seattle",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Allow detached accessory dwelling unit to existing single-family use  per land use code.  Construct as single-family dwelling  per plan.",
+     "status": "Issued",
+     "issued": "2026-05-05",
+     "completed": "",
+     "cost": "132249.0000",
+     "address": "3432 WALNUT AVE SW",
+     "zip": "98116",
+     "link": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7045204-CN"
+    }
+   ]
+  },
+  {
    "slug": "chris-louis-castello",
    "name": "Chris Louis Castello",
    "permits_total": 1,
@@ -22379,7 +22411,7 @@
    "median_cost": null,
    "license": {
     "number": "LNLBUBL821PH",
-    "status": "SUSPENDED",
+    "status": "ACTIVE",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "2018-10-08",
     "expires": "2028-11-03",
