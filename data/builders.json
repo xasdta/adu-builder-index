@@ -6,8 +6,8 @@
   ],
   "by_city": {
    "Seattle": {
-    "total": 12324,
-    "completed": 7087,
+    "total": 12330,
+    "completed": 7103,
     "permits_by_year": {
      "2010": 157,
      "2011": 117,
@@ -25,11 +25,11 @@
      "2023": 1031,
      "2024": 932,
      "2025": 1034,
-     "2026": 407
+     "2026": 404
     }
    },
    "Bellevue": {
-    "total": 220,
+    "total": 235,
     "completed": 48,
     "permits_by_year": {
      "2021": 1,
@@ -37,14 +37,14 @@
      "2023": 9,
      "2024": 23,
      "2025": 36,
-     "2026": 52
+     "2026": 53
     }
    }
   },
-  "total_permits": 12544,
-  "completed_permits": 7135,
-  "attributed_permits": 824,
-  "builders_listed": 590,
+  "total_permits": 12565,
+  "completed_permits": 7151,
+  "attributed_permits": 831,
+  "builders_listed": 593,
   "permits_by_year": {
    "2010": 157,
    "2011": 117,
@@ -62,9 +62,9 @@
    "2023": 1040,
    "2024": 955,
    "2025": 1070,
-   "2026": 459
+   "2026": 457
   },
-  "generated": "2026-12-14"
+  "generated": "2026-12-21"
  },
  "builders": [
   {
@@ -6254,7 +6254,7 @@
     "status": "ACTIVE",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "1995-01-10",
-    "expires": "2027-01-06",
+    "expires": "2029-01-06",
     "city": "SEATTLE",
     "ubi": "601592264"
    },
@@ -15991,7 +15991,7 @@
   },
   {
    "slug": "aedifex-inc",
-   "name": "Aedifex, Inc..",
+   "name": "Aedifex Inc.",
    "permits_total": 1,
    "permits_completed": 1,
    "cities": {
@@ -16003,7 +16003,15 @@
    "first_year": "2020",
    "last_year": "2020",
    "median_cost": 300000.0,
-   "license": null,
+   "license": {
+    "number": "AEDIFI*945RA",
+    "status": "ACTIVE",
+    "type": "CONSTRUCTION CONTRACTOR",
+    "effective": "2006-12-01",
+    "expires": "2027-10-04",
+    "city": "SEATTLE",
+    "ubi": "602299725"
+   },
    "permits": [
     {
      "permitnum": "6776261-CN",
@@ -18173,7 +18181,7 @@
    "median_cost": null,
    "license": {
     "number": "ALLWAAC074C3",
-    "status": "SUSPENDED",
+    "status": "ACTIVE",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "1993-02-23",
     "expires": "2028-05-08",
@@ -18970,6 +18978,186 @@
    ]
   },
   {
+   "slug": "everton-homes-llc",
+   "name": "Everton Homes LLC",
+   "permits_total": 11,
+   "permits_completed": 0,
+   "cities": {
+    "Bellevue": {
+     "total": 11,
+     "completed": 0
+    }
+   },
+   "first_year": "2026",
+   "last_year": "2026",
+   "median_cost": null,
+   "license": {
+    "number": "EVERTHL807OT",
+    "status": "ACTIVE",
+    "type": "CONSTRUCTION CONTRACTOR",
+    "effective": "2020-09-30",
+    "expires": "2028-09-30",
+    "city": "Bellevue",
+    "ubi": "604629985"
+   },
+   "permits": [
+    {
+     "permitnum": "26 111202 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Spirit 166th \u2014 Demolish 1 home. Build one home with ADU in same building.  Includes plumbing, electrical and mechanical. ",
+     "status": "Issued",
+     "issued": "2026-08-10",
+     "completed": "",
+     "cost": null,
+     "address": "2520 166th Ave SE",
+     "zip": "98008",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20111202%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 106759 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Bretton 12th \u2014 Demolish 1 home. Build 1 home and an ADU in the same building. Includes mechanical, electrical, and plumbing.",
+     "status": "Issued",
+     "issued": "2026-07-11",
+     "completed": "",
+     "cost": null,
+     "address": "17612 NE 12th St",
+     "zip": "98008",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20106759%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 109076 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "EG149th Anil \u2014 Demo existing home. Build New Home with ADU in same structure. Includes mechanical, electrical, and plumbing.",
+     "status": "Issued",
+     "issued": "2026-07-10",
+     "completed": "",
+     "cost": null,
+     "address": "4037 149th Ave SE",
+     "zip": "98006",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20109076%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 104607 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "EG 146th \u2014 Demolish 1 home. Build a new home with an ADU in the same structure. Includes clearing and grading. Includes mechanical, electrical, plumbing.",
+     "status": "Issued",
+     "issued": "2026-06-02",
+     "completed": "",
+     "cost": null,
+     "address": "3729 146th Ave SE",
+     "zip": "98006",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20104607%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "25 130348 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "NW 30th \u2014 Demolish home and garage. Build new home with ADU. Includes mechanical, electrical, and plumbing.",
+     "status": "Issued",
+     "issued": "2026-05-12",
+     "completed": "",
+     "cost": null,
+     "address": "2968 98th Ave NE",
+     "zip": "98004",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20130348%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "25 127677 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "NW 21st \u2014 Demolish home. Build new home including ADU.  Includes plumbing, electrical or mechanical. ",
+     "status": "Issued",
+     "issued": "2026-05-01",
+     "completed": "",
+     "cost": null,
+     "address": "10261 NE 21st Pl",
+     "zip": "98004",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20127677%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "25 127038 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Surrey 109th \u2014 Demolilsh one home. Build a new home with an ADU. Includes mechanical, electrical, and plumbing.",
+     "status": "Issued",
+     "issued": "2026-04-20",
+     "completed": "",
+     "cost": null,
+     "address": "142 109th Ave SE",
+     "zip": "98004",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20127038%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 104277 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "EG 41st Cosacchi \u2014 Demolish home. Build new SFR with an ADU - both in the same structure.",
+     "status": "Pending",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "14433 SE 41st St",
+     "zip": "98006",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20104277%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 121590 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "NW 14th Kup \u2014 Construction of a New SFR with Attached ADU.",
+     "status": "Open",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "11013 NE 14th St",
+     "zip": "98004",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20121590%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 126019 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "NE 102nd \u2014 Construction of a new SFR with Attached ADU",
+     "status": "Open",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "1520 102nd Ave NE",
+     "zip": "98004",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20126019%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 126616 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "EG 155th \u2014 CONSTRUCTION OF A NEW SFR WITH AADU.",
+     "status": "Pending",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "4010 155th Ave SE",
+     "zip": "98006",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20126616%20BS/BELLEVUE"
+    }
+   ]
+  },
+  {
    "slug": "terrene-clearinghouse-llc",
    "name": "Terrene Clearinghouse LLC",
    "permits_total": 10,
@@ -19136,13 +19324,13 @@
    ]
   },
   {
-   "slug": "everton-homes-llc",
-   "name": "Everton Homes LLC",
-   "permits_total": 10,
+   "slug": "contemporary-classic-homes-llc",
+   "name": "Contemporary Classic Homes LLC",
+   "permits_total": 3,
    "permits_completed": 0,
    "cities": {
     "Bellevue": {
-     "total": 10,
+     "total": 3,
      "completed": 0
     }
    },
@@ -19150,154 +19338,56 @@
    "last_year": "2026",
    "median_cost": null,
    "license": {
-    "number": "EVERTHL807OT",
+    "number": "CONTECH777D2",
     "status": "ACTIVE",
     "type": "CONSTRUCTION CONTRACTOR",
-    "effective": "2020-09-30",
-    "expires": "2028-09-30",
-    "city": "Bellevue",
-    "ubi": "604629985"
+    "effective": "2023-03-22",
+    "expires": "2027-03-22",
+    "city": "MAPLE VALLEY",
+    "ubi": "604880683"
    },
    "permits": [
     {
-     "permitnum": "26 111202 BS",
+     "permitnum": "26 111210 BS",
      "city": "Bellevue",
      "attributed": null,
      "adu_sqft": null,
-     "description": "Spirit 166th \u2014 Demolish 1 home. Build one home with ADU in same building.  Includes plumbing, electrical and mechanical. ",
-     "status": "Issued",
-     "issued": "2026-08-10",
-     "completed": "",
-     "cost": null,
-     "address": "2520 166th Ave SE",
-     "zip": "98008",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20111202%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "26 106759 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "Bretton 12th \u2014 Demolish 1 home. Build 1 home and an ADU in the same building. Includes mechanical, electrical, and plumbing.",
-     "status": "Issued",
-     "issued": "2026-07-11",
-     "completed": "",
-     "cost": null,
-     "address": "17612 NE 12th St",
-     "zip": "98008",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20106759%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "26 109076 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "EG149th Anil \u2014 Demo existing home. Build New Home with ADU in same structure. Includes mechanical, electrical, and plumbing.",
-     "status": "Issued",
-     "issued": "2026-07-10",
-     "completed": "",
-     "cost": null,
-     "address": "4037 149th Ave SE",
-     "zip": "98006",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20109076%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "26 104607 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "EG 146th \u2014 Demolish 1 home. Build a new home with an ADU in the same structure. Includes clearing and grading. Includes mechanical, electrical, plumbing.",
-     "status": "Issued",
-     "issued": "2026-06-02",
-     "completed": "",
-     "cost": null,
-     "address": "3729 146th Ave SE",
-     "zip": "98006",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20104607%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "25 130348 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "NW 30th \u2014 Demolish home and garage. Build new home with ADU. Includes mechanical, electrical, and plumbing.",
-     "status": "Issued",
-     "issued": "2026-05-12",
-     "completed": "",
-     "cost": null,
-     "address": "2968 98th Ave NE",
-     "zip": "98004",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20130348%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "25 127677 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "NW 21st \u2014 Demolish home. Build new home including ADU.  Includes plumbing, electrical or mechanical. ",
-     "status": "Issued",
-     "issued": "2026-05-01",
-     "completed": "",
-     "cost": null,
-     "address": "10261 NE 21st Pl",
-     "zip": "98004",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20127677%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "25 127038 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "Surrey 109th \u2014 Demolilsh one home. Build a new home with an ADU. Includes mechanical, electrical, and plumbing.",
-     "status": "Issued",
-     "issued": "2026-04-20",
-     "completed": "",
-     "cost": null,
-     "address": "142 109th Ave SE",
-     "zip": "98004",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/25%20127038%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "26 104277 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "EG 41st Cosacchi \u2014 Demolish home. Build new SFR with an ADU - both in the same structure.",
+     "description": "Manisha \u2014 Tear down existing home and build new SFR with ADU",
      "status": "Pending",
      "issued": "",
      "completed": "",
      "cost": null,
-     "address": "14433 SE 41st St",
+     "address": "16227 NE 3rd Pl",
+     "zip": "98008",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20111210%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 128872 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Grandhi Project \u2014 Tear down existing home and build new SFR with ADU, 25-129497DH",
+     "status": "Pending",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "131 145th Pl NE",
+     "zip": "98007",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20128872%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 128134 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Dinesh Project \u2014 Demolish existing home and build a new SFR with lower level ADU",
+     "status": "Pending",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "4045 149th Ave SE",
      "zip": "98006",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20104277%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "26 121590 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "NW 14th Kup \u2014 Construction of a New SFR with Attached ADU.",
-     "status": "Open",
-     "issued": "",
-     "completed": "",
-     "cost": null,
-     "address": "11013 NE 14th St",
-     "zip": "98004",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20121590%20BS/BELLEVUE"
-    },
-    {
-     "permitnum": "26 126019 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "NE 102nd \u2014 Construction of a new SFR with Attached ADU",
-     "status": "Open",
-     "issued": "",
-     "completed": "",
-     "cost": null,
-     "address": "1520 102nd Ave NE",
-     "zip": "98004",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20126019%20BS/BELLEVUE"
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20128134%20BS/BELLEVUE"
     }
    ]
   },
@@ -19904,6 +19994,52 @@
      "address": "106 147th Ave SE",
      "zip": "98007",
      "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/24%20106540%20BS/BELLEVUE"
+    }
+   ]
+  },
+  {
+   "slug": "hm-custom-llp-cory-frederick-horton",
+   "name": "Hm Custom Llp Cory Frederick Horton",
+   "permits_total": 2,
+   "permits_completed": 0,
+   "cities": {
+    "Bellevue": {
+     "total": 2,
+     "completed": 0
+    }
+   },
+   "first_year": "2026",
+   "last_year": "2026",
+   "median_cost": null,
+   "license": null,
+   "permits": [
+    {
+     "permitnum": "26 128814 BS",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Kwok Yang Residence \u2014 Demolish existing SFR. Build a new SFR with accessible  access bridge to existing detached garage with accessory  living quarters below. Convert accessory living quarters  (studio) to DADU (under separate permit 26 128810 BU.) Site improvements to allow site access  and greater accessibility to waterbased activities., 26 100606 DC",
+     "status": "Pending",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "6033 Hazelwood Ln SE",
+     "zip": "98006",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20128814%20BS/BELLEVUE"
+    },
+    {
+     "permitnum": "26 128810 BU",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Kwok Yang - DADU \u2014 Convert accessory living quarters (studio) to DADU. Refurbish exterior., 1864803",
+     "status": "Pending",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "6033 Hazelwood Ln SE",
+     "zip": "98006",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20128810%20BU/BELLEVUE"
     }
    ]
   },
@@ -21931,7 +22067,7 @@
    "median_cost": 618660.0,
    "license": {
     "number": "TCHCLL*782J7",
-    "status": "ACTIVE",
+    "status": "SUSPENDED",
     "type": "CONSTRUCTION CONTRACTOR",
     "effective": "2022-05-03",
     "expires": "2028-05-04",
@@ -22432,46 +22568,6 @@
      "address": "1633 169th Ave NE",
      "zip": "98008",
      "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20114420%20BS/BELLEVUE"
-    }
-   ]
-  },
-  {
-   "slug": "contemporary-classic-homes-llc",
-   "name": "Contemporary Classic Homes LLC",
-   "permits_total": 1,
-   "permits_completed": 0,
-   "cities": {
-    "Bellevue": {
-     "total": 1,
-     "completed": 0
-    }
-   },
-   "first_year": "2026",
-   "last_year": "2026",
-   "median_cost": null,
-   "license": {
-    "number": "CONTECH777D2",
-    "status": "ACTIVE",
-    "type": "CONSTRUCTION CONTRACTOR",
-    "effective": "2023-03-22",
-    "expires": "2027-03-22",
-    "city": "MAPLE VALLEY",
-    "ubi": "604880683"
-   },
-   "permits": [
-    {
-     "permitnum": "26 111210 BS",
-     "city": "Bellevue",
-     "attributed": null,
-     "adu_sqft": null,
-     "description": "Manisha \u2014 Tear down existing home and build new SFR with ADU",
-     "status": "Pending",
-     "issued": "",
-     "completed": "",
-     "cost": null,
-     "address": "16227 NE 3rd Pl",
-     "zip": "98008",
-     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20111210%20BS/BELLEVUE"
     }
    ]
   },
@@ -23984,6 +24080,86 @@
      "address": "17163 NE 5th Pl",
      "zip": "98008",
      "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20125022%20BR/BELLEVUE"
+    }
+   ]
+  },
+  {
+   "slug": "volcano-builders-inc",
+   "name": "Volcano Builders Inc.",
+   "permits_total": 1,
+   "permits_completed": 0,
+   "cities": {
+    "Bellevue": {
+     "total": 1,
+     "completed": 0
+    }
+   },
+   "first_year": "2026",
+   "last_year": "2026",
+   "median_cost": null,
+   "license": {
+    "number": "VOLCABI792C6",
+    "status": "ACTIVE",
+    "type": "CONSTRUCTION CONTRACTOR",
+    "effective": "2021-02-26",
+    "expires": "2027-02-26",
+    "city": "BELLEVUE",
+    "ubi": "604700955"
+   },
+   "permits": [
+    {
+     "permitnum": "26 126670 BU",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "Lamb Residence - Basement \u2014 1.\tInterior remodel of existing unfinished basement to create a bathroom, office and living room space. (280 square feet).",
+     "status": "Pending",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "16900 NE 32nd St",
+     "zip": "98008",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20126670%20BU/BELLEVUE"
+    }
+   ]
+  },
+  {
+   "slug": "flex-renovations-llc",
+   "name": "Flex Renovations LLC",
+   "permits_total": 1,
+   "permits_completed": 0,
+   "cities": {
+    "Bellevue": {
+     "total": 1,
+     "completed": 0
+    }
+   },
+   "first_year": "2026",
+   "last_year": "2026",
+   "median_cost": null,
+   "license": {
+    "number": "FLEXRRL834OL",
+    "status": "ACTIVE",
+    "type": "CONSTRUCTION CONTRACTOR",
+    "effective": "2017-09-13",
+    "expires": "2028-06-05",
+    "city": "Auburn",
+    "ubi": "604165459"
+   },
+   "permits": [
+    {
+     "permitnum": "26 128490 BU",
+     "city": "Bellevue",
+     "attributed": null,
+     "adu_sqft": null,
+     "description": "George Remodel \u2014 Remodel lower level and establish existing ADU",
+     "status": "Canceled",
+     "issued": "",
+     "completed": "",
+     "cost": null,
+     "address": "10043 NE 33rd St",
+     "zip": "98004",
+     "link": "https://permitsearch.mybuildingpermit.com/PermitDetails/26%20128490%20BU/BELLEVUE"
     }
    ]
   }
