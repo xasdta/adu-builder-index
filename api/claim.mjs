@@ -25,6 +25,9 @@ async function rawBody(req) {
   return Buffer.concat(chunks).toString("utf8");
 }
 
+// Form-spam guard (2027-01-01): links and non-English scripts in a form never cause mail.
+const SPAM = /https?:\/\/|www\.|<a\s|\[url|share\.google|[\p{Script=Cyrillic}\p{Script=Han}\p{Script=Arabic}]{3}/iu;
+
 export default async function handler(req, res) {
   if (req.method !== "POST") {
     res.setHeader("Allow", "POST");
@@ -50,6 +53,7 @@ export default async function handler(req, res) {
   const wants = String(f.request_type || "").trim();
 
   if (f.botcheck || !company || !email) return seeOther("/thanks.html");
+  if ([company, email, license, phone, message].some((v) => SPAM.test(v))) return seeOther("/thanks.html");
 
   const send = (subject, lines) => notify({
     subject, lines, apiKey: process.env.RESEND_API_KEY,
